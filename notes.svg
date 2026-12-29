@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 880">
+ <defs><pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path fill="none" stroke="#4187ae" stroke-width=".7" opacity=".42" d="M25 0H0V25"/></pattern></defs>
+ <rect width="200" height="880" fill="url(#grid)"/>
+ <g fill="none" stroke="#3b95b4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(34 122) rotate(-10)"><path d="M0 0l46-18L92 0 46 18ZM17 7v21q29 19 58 0V7M46 0l40 10v21l-3 8h6l-3-8"/><circle cx="46" r="2"/></g>
+  <g transform="translate(30 380)"><path d="M0-71V0h102M14-5v-19h12v19m9 0v-32h12v32m9 0v-25h12v25m9 0v-51h12v51M8-34l34-20 20 11 31-29h-12m12 0v12"/></g>
+  <g transform="translate(65 563) rotate(12)"><rect width="58" height="80" rx="6"/><rect x="8" y="8" width="42" height="17" rx="2"/><path d="M10 37h5m11 0h5m11 0h5M10 52h5m11 0h5m13-2v19M10 67h21" stroke-width="4"/></g>
+  <path d="M35 780h88m-44 0v62m-29-46h13m-13 14h13m30-14h14m-14 14h14"/>
+  <path d="M43 222h14m-7-7v14M93 487h14m-7-7v14M18 700h14m-7-7v14"/>
+ </g>
+</svg>
